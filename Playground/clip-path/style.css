@@ -1,0 +1,26 @@
+body {
+    min-height: 100vh;
+}
+
+.shapes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shapes div {
+    height: 150px;
+    width: 150px;
+}
+
+.circle {
+    background: red;
+    clip-path: circle(50px at 100px 100px);
+}
+
+.path-func {
+    background: yellow;
+    clip-path: path("M 10,40 L 70,40 L 80,30 L 80,10 L 90,0 L 140,0 L 150,10 L 150,190 L 140,200 L 10,200 L 0,190 L 0,50 L 10,40 Z"); /*M: open cords  Z:close* L for a line, Use A smooth lines */
+    /*Replacing L with A removes the sharp curves: A rx,ry x-axis-rotation, large-arc-flag, sweep-flag*/
+    /*rx,ry: ellipse radius, sweep-flag: curve direction*/
+}

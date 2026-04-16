@@ -1,0 +1,83 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.circles, .squares {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    margin-bottom: 10px;
+}
+
+.circles div, .squares div{
+    height: 180px;
+    width: 180px;
+    margin-right: 10px;
+}
+
+
+.circles div{
+    border-radius: 50%;
+}
+
+
+
+.gradient--one{
+    background-image: conic-gradient(from 90deg,  red, blue, red);
+    /*Extra red added for transition smoothing*/
+}
+
+
+.gradient--two{
+    background-image: conic-gradient(from 180deg, red, blue, green);
+}
+
+.gradient--three{
+    background-image: conic-gradient(from 270deg, yellow, blue, maroon);
+}
+
+
+.gradient--four{
+    /*Red at 12 oclock, blue at 270+55 deg, yellow in the remaining 35deg*/
+    background-image: conic-gradient(red 0deg, blue 325deg, green);
+}
+
+.gradient--five {
+    background-color: red;
+    /*red stops at 15, then blue at 10, then yellow at 45, then the pattern repeats*/
+    /*rgba a: for opacity r,g,b For how much red, green and blue*/
+    background-image: repeating-conic-gradient(rgba(0,0,0,.2) 0,
+					       rgba(255,0,0,1) 15deg,
+					       rgba(0,0,255,.6) 10deg,
+					       yellow 45deg);
+}
+
+
+
+.squares div {
+    border-radius: 0px;
+}
+
+
+.gradient--six {
+    border-radius: 0;
+    /*By providing two consecutive stops we kill the smoothing in between colors and mark a colors start
+     and stop
+   /*yellow border at 0,90,180,270 .. same for black*/
+   /**/
+    background-image:  conic-gradient(yellow 0,
+				      yellow 90deg,
+				      black 90deg,
+				      black 180deg,
+				      yellow 180deg,
+				      yellow 270deg,
+				      black 270deg,
+				      black 0deg
+);
+    background-size: 1.5em 1.5em;
+}
